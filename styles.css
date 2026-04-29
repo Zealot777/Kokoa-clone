@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Domine:wght@400..700&family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import "reset.css";
+@import "variables.css";
+
+/* Component */
+@import "component/status.css";
+@import "component/navigation.css";
+@import "component/profile.css";
+@import "component/screen-header.css";
+@import "component/badge.css";
+@import "component/ui.css";
+@import "component/icon-row.css";
+/* Screen */
+@import "screens/login.css";
+@import "screens/friends.css";
+@import "screens/find.css";
+@import "screens/more.css";
+@import "screens/settings.css";
+body {
+    
+  
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+
+}
+
+.main-screen{
+    padding: 0px var(--horizontal-space);
+}

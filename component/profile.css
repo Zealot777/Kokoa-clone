@@ -1,0 +1,56 @@
+.user-profile, .user-profile--text{
+    display: flex;
+}
+.user-profile{
+    margin: var(--horizontal-space);
+}
+.user-profile-image{
+    background-color: var(--yellow);
+    width: 60px;
+    height: 60px;
+    border-radius: 30px;
+    padding: 5px;
+    margin: 10px;
+}
+.user-profile-image--xl{
+    width: 90px;
+    height: 90px;
+    border-radius: 30px;
+    margin: 10px;
+}
+.user-profile--text,.user-profile--name--xl{
+    flex-direction: column;
+    
+    justify-content: center;
+    margin: 0px 10px;
+}
+.user-profile--name{
+    font-size: var(--text-font-size);
+    margin: 0px 10px;
+}
+
+.user-profile--name--xl{
+    font-size: var(--title-font-size);
+    font-weight: bold;
+}
+.user-profile--message{
+    font-size: var(--ui-font-size);
+    color: var(--ui-font-color);
+}
+.user-profile--notification{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    justify-content: center;
+    right: 10px;
+    align-items: flex-end;
+}
+.user-profile--notification--badge{
+   margin-right: 5px;
+}
+.user-profile--notification--time{
+    font-size: var(--ui-font-size);
+    color: var(--ui-font-color);
+    padding:10px;
+    
+}

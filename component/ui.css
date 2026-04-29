@@ -1,0 +1,14 @@
+.ui-between--table{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.ui-text{
+    margin: 30px;
+    font-size: var(--ui-font-size);
+    color: var(--ui-font-color);
+}
+.ui-title{
+    font-size: var(--title-font-size);
+}

@@ -1,0 +1,11 @@
+.screen-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: var(--title-font-size);
+    font-weight: var(--title-font-weight);
+    margin: var(--horizontal-space);
+}
+.screen-header i{
+  padding: 0 15px;
+}

@@ -1,0 +1,82 @@
+
+
+.find-box{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px lightgray solid;
+}
+
+.find-badge{
+    position: absolute;
+    top:-10px;
+    right: 0px;
+}
+.find-main{
+    border-bottom: 1px var(--ui-line-color) solid;
+    padding: 30px;
+    margin: 30px;
+}
+.find-icon{
+    display: flex;
+    font-size: var(--text-font-size);
+    justify-content: space-between;
+}
+.find-table{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.find-table i{
+    margin: 30px;
+}
+.why-are-you--alone{
+    padding: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 1px var(--ui-line-color) solid;
+}
+.find-openchat{
+    display: flex;
+    width: 30%;
+    flex-direction: column;
+    margin: 30px;
+    overflow-x: hidden;    
+}
+.find-members{
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+.find-title{
+    font-size: 50px;
+    margin-left: 10px;
+}
+.find-text
+{
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-size: var(--text-font-size);
+    color: lightgray;
+    margin-left: 10px;
+}
+.find-members--photo{
+    display: flex;
+    width: 20px;
+    height: 20px;
+    border-radius: 10px;
+    margin:0;
+}
+.find-members--active{
+    font-size: 20px;
+    color: hotpink;
+}
+.find-members--thumbnail{
+    width: 150px;
+    height:150px;
+    border-radius: 5px;
+    margin: 30px;
+}

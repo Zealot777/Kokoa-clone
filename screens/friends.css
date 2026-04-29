@@ -1,0 +1,19 @@
+.display-bar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: whitesmoke;
+    padding: 10px;
+    font-size: var(--ui-font-size);
+}
+.friend-list{
+    width: 90%;
+    display: flex;
+    align-content: center;
+    justify-content: space-between;
+    font-size: var(--ui-font-size);
+    padding-top: 20px;
+    margin: 30px;
+    color: var(--ui-font-color);
+    border-top: 1px silver solid;
+}

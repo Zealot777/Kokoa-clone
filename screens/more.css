@@ -1,0 +1,4 @@
+.user-profile--icon-container {
+    margin:30px;
+    margin-left: auto; /* 왼쪽 여백을 최대로 확보하여 오른쪽으로 밀어냄 */
+}

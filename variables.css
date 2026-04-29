@@ -1,0 +1,13 @@
+:root {
+  --yellow: #fae100;
+  --horizontal-space: 25px;
+  --main-border: 1px solid rgba(0, 0, 0, 0.2);
+  --title-font-size:40px;
+  --title-font-weight:600;
+  --text-font-size:25px;
+  
+  --ui-font-size:20px;
+  --ui-font-color:silver;
+  --ui-line-color:lightgray;
+
+}

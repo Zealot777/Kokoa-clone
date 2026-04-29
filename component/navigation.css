@@ -1,0 +1,77 @@
+.nav{
+    background-color: whitesmoke;
+    border-top: 1px lightgray solid;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+.nav-list{
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 50px;
+    height: 80px;
+    align-items: center;
+    list-style: none;
+}
+.nav-icon {
+    position: relative;
+    /* 추가: li가 nav-list의 높이를 100% 채우도록 함 */
+    height: 80px;
+    width: 80px;
+    flex: 1; /* 모든 칸이 동일한 너비를 가지게 함 */
+    display: flex;
+    justify-content: center;
+}
+.nav-link {
+    /* inline에서 flex로 변경하여 크기 값을 가질 수 있게 함 */
+    display: flex; 
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height:100%;
+    
+
+    text-decoration: none;
+    cursor: pointer; /* 마우스 커서가 손가락 모양으로 변하게 함 */
+}
+.nav-link i {
+    /* 폰트어썸 fa-3x를 쓰더라도 고정 너비를 주면 더 정교해집니다 */
+    width: 45px; 
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.nav-icon--link{
+    display: block;
+    width: 100%;
+    height: 100%
+}
+.nav-notification {
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* 위치를 아이콘의 오른쪽 위로 조정 */
+    top: 0px; 
+    right: 150px;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background-color: tomato;
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+}
+.nav-alarm {
+    position: absolute;
+    /* 위치를 점의 형태에 맞게 조정 */
+    top: 0;
+    right: 150px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: tomato;
+}

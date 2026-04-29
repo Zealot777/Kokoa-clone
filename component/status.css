@@ -1,0 +1,10 @@
+.status-bar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+    font-size: 22px;
+    font-weight: bold;
+    box-shadow: 1px 1px rgba (0 0 0 20%);
+    margin: 10px;
+}

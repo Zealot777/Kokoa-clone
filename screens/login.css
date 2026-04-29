@@ -1,0 +1,55 @@
+.welcome-header{
+    display: flex;
+    margin-top: 145px;
+    flex-direction: column;
+    align-items: center;
+}
+.welcome-title{
+    
+    text-align: center;
+    font-size: var(--title-font-size);
+    font-weight: var(--title-font-weight);
+}
+.welcome-text{
+    margin-top: 45px;
+    text-align: center;
+    font-size: var(--text-font-size);
+    color: grey;
+    word-wrap: normal;
+    width: 50%;
+}
+
+.kokoa-login{
+    margin-top: 45px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.kokoa-login--input{
+    width: 90%;
+    font-size: var(--ui-font-size);
+    color: lightgray;
+    border: none;
+    border-bottom: 1px lightgray solid;
+    padding: var(--horizontal-space);
+    margin: 10px;
+}
+.welcome-function{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.welcome-button
+{
+    width:90%;
+    font-size:var(--ui-font-size);
+    padding: var(--horizontal-space);
+    text-align: center;
+    background-color: whitesmoke;
+    margin: 10px;
+}
+.welcome-find{
+    font-weight: 500;
+    font-size: var(--ui-font-size);
+}
